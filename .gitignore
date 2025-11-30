@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv
+venv/
+ENV/
+env/
+
+# Environment Variables
+.env
+
+# Data
+data/
+*.pdf
+*.png
+*.jpg
+*.zip
+
+# Logs and Debug
+*.log
+debug_output.txt
+test_output.txt
+test_output_final.txt
+error_log.txt
+debug_extraction.py
+
+# IDE
+.vscode/
+.idea/
